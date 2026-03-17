@@ -1,0 +1,291 @@
+.shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 2rem auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.headline {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.3rem 1.4rem;
+  background: linear-gradient(150deg, rgba(247, 92, 33, 0.22), rgba(255, 210, 117, 0.2));
+  animation: rise 420ms ease;
+}
+
+.kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+h1 {
+  margin: 0.2rem 0 0.55rem;
+  font-size: clamp(1.7rem, 4vw, 2.75rem);
+  line-height: 1.05;
+}
+
+h2 {
+  margin: 0 0 0.8rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1rem;
+  background: var(--card);
+  box-shadow: 0 16px 30px rgba(41, 24, 10, 0.06);
+  animation: rise 520ms ease;
+}
+
+.auth-card {
+  max-width: 520px;
+}
+
+.shop-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.8rem;
+}
+
+.product-card {
+  border: 1px solid #f8cfb2;
+  border-radius: 14px;
+  background: #fff9f4;
+  padding: 0.8rem;
+}
+
+.category-pill {
+  margin: 0;
+  font-size: 0.72rem;
+  color: #8a4d2d;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.product-card h3 {
+  margin: 0.45rem 0;
+  font-size: 1.05rem;
+}
+
+.price {
+  margin: 0;
+  font-size: 1.06rem;
+  color: #8f2e00;
+  font-weight: 800;
+}
+
+.stock {
+  margin: 0.28rem 0 0.6rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+  font-weight: 650;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input,
+select {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 11px;
+  padding: 0.6rem 0.7rem;
+}
+
+button {
+  border: none;
+  border-radius: 11px;
+  padding: 0.58rem 0.86rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 140ms ease, filter 140ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+button:disabled {
+  opacity: 0.56;
+  cursor: not-allowed;
+}
+
+.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.6rem;
+}
+
+.status-line {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0.25rem 0;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px dashed #f3c8a7;
+  padding: 0.55rem 0;
+}
+
+.qty-box {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  padding: 0;
+}
+
+.cart-total {
+  margin: 0.8rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  border: 1px solid #f5cfb4;
+  background: #fff7f0;
+  border-radius: 12px;
+  padding: 0.72rem;
+}
+
+.admin-layout {
+  align-items: start;
+}
+
+.crud-list {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.8rem;
+}
+
+.crud-item {
+  border: 1px solid #f5cfb4;
+  background: #fff7f0;
+  border-radius: 12px;
+  padding: 0.65rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.compact-row {
+  margin-top: 0;
+}
+
+.compact-row button {
+  padding: 0.42rem 0.68rem;
+}
+
+.half-width {
+  flex: 1;
+  min-width: 130px;
+}
+
+.debug-card {
+  background: #fff4e8;
+}
+
+.debug-grid {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.debug-grid p {
+  margin: 0;
+  word-break: break-all;
+}
+
+.debug-body {
+  margin-top: 0.55rem;
+  padding: 0.55rem;
+  border: 1px dashed #efbe95;
+  border-radius: 10px;
+  background: #fff9f4;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .shell {
+    width: min(1120px, calc(100% - 1rem));
+    margin: 1rem auto;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
